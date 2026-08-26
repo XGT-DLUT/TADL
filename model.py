@@ -55,8 +55,8 @@ class T5ForGenerate(pl.LightningModule):
         losses_no_prompt = self.compute_sample_losses(logits_no_prompt, labels)
         losses_with_prompt = self.compute_sample_losses(logits_with_prompt, labels)
 
-        # 比较每个样本的损失，选择较大者作为最终损失
-        final_losses = torch.where(losses_with_prompt > losses_no_prompt, losses_with_prompt, losses_no_prompt)
+        # 结合双通道损失
+        final_losses = losses_with_prompt + losses_no_prompt
 
         # 计算 batch 的平均损失用于梯度更新
         loss = final_losses.mean()
