@@ -2,7 +2,7 @@
 
 ## Introduction 🧩
 
-This repository contains the implementation for the paper **"Hard Example Mining-Driven Label Alignment for LLMs in Aspect Sentiment Triplet Extraction."**  The proposed approach leverages a T5 model as an intermediate aligner to better align LLM responses with ground-truth labels, enhancing performance in aspect sentiment triplet extraction tasks.
+This repository contains the implementation for the paper **"Task-Anchored Dual-View Learning with Large Language Model Predictions for Aspect Sentiment Triplet Extraction."**  The proposed approach leverages a T5 model as an intermediate aligner to better align LLM responses with ground-truth labels, enhancing performance in aspect sentiment triplet extraction tasks.
 
 ## Environment Setup ⚙️
 
